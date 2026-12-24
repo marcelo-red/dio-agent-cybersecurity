@@ -50,8 +50,7 @@ Além do fluxo básico do desafio, estruturei a skill para que **toda análise c
 ### Passo a passo
 1. **Clone este repositório:**
    ```bash
-   git clone https://github.com/marcelo-red/dio-agent-cybersecurity.git
-cd dio-agent-cybersecurity
+   https://github.com/marcelo-red/dio-agent-cybersecurity.git
 
    ```
 2. **Acesse a pasta raiz do projeto** *(passo essencial para que o harness carregue o `AGENTS.md` e as skills)*:
@@ -112,9 +111,9 @@ Este projeto tem caráter **estritamente educacional e defensivo**. As instruç�
 
 Desenvolvido por **Marcelo Dos Santos Nardi** durante o desafio de projetos da **[DIO (Digital Innovation One)](https://dio.me)**.
 
-www.linkedin.com/in/marcelo-nardi-b2719842b
+- **LinkedIn:** [Marcelo Dos Santos Nardi](https://linkedin.com)
 
-
-https://github.com/marcelo-red/dio-agent-cybersecurity.git
+  
+- **GitHub:** [marcelo-red](https://github.com/marcelo-red/dio-agent-cybersecurity)
 
 **
