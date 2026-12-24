@@ -1,4 +1,3 @@
-<img width="1920" height="1080" alt="Print da análise de vulnerabilidade" src="https://github.com/user-attachments/assets/fe8c0fdd-d6a9-45f0-bb47-bd5d1bd172c9" />
 **# 🛡️ DIO Agent — Mentor de Cibersegurança & AppSec
 
 ![Status](https://shields.io)
@@ -75,19 +74,32 @@ Além do fluxo básico do desafio, estruturei a skill para que **toda análise c
 ### 1. Postura Investigativa (Perguntas de Contexto)
 Ao apresentar um cenário de **servidor Ubuntu de laboratório exposto na internet**, o agente não entrega comandos imediatos — ele primeiro investiga a superfície de ataque e os controles existentes:
 
-![Print das perguntas de contexto do agente](./docs/prints/01-perguntas-contexto.png)
-<img width="1920" height="1080" alt="Print da análise de vulnerabilidade" src="https://github.com/user-attachments/assets/48bdeb57-fb5f-4136-b34f-763e7b217ea8" />
+Print das perguntas de contexto do agente
+
+
+<img width="1894" height="1027" alt="Print das perguntas de contexto do agente" src="https://github.com/user-attachments/assets/61edf1b1-6474-4654-a990-a4d82b9ef3cc" />
+
+
+<img width="1892" height="1031" alt="Print das perguntas de contexto do agente 2" src="https://github.com/user-attachments/assets/ca246537-7f68-4616-9727-b29fbd6c4a0f" />
 
 
 ### 2. Análise de SQL Injection (`app.py`) + MITRE ATT&CK
 Análise de um endpoint de login vulnerável (concatenação direta de strings SQL), mapeando a técnica **MITRE ATT&CK T1190**, a **CWE-89** e a severidade do risco:
 
-![Print da análise de vulnerabilidade no app.py](./docs/prints/02-analise-sqli.png)
+
+Print da análise de vulnerabilidade no app.py 
+
+
+<img width="1895" height="1031" alt="Print da análise de vulnerabilidade" src="https://github.com/user-attachments/assets/e4dafdc7-7835-46b6-9ece-be610fd6e706" />
+
 
 ### 3. Validação Pós-Correção (Consulta Parametrizada)
 Após refatorar o `app.py` utilizando *Prepared Statements*, uma nova varredura confirma a mitigação da falha:
 
-![Print da validação após correção](./docs/prints/03-validacao-correcao.png)
+Print da validação após correção
+
+
+<img width="1892" height="1029" alt="Print da validação após correção" src="https://github.com/user-attachments/assets/ef4b7446-0b03-4974-8b98-d4f0dbfde940" />
 
 ---
 
