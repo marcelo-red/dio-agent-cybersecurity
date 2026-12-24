@@ -50,11 +50,12 @@ Além do fluxo básico do desafio, estruturei a skill para que **toda análise c
 ### Passo a passo
 1. **Clone este repositório:**
    ```bash
-   git clone https://github.com[SEU-USUARIO-GITHUB]/[NOME-DO-REPOSITORIO].git
+   git clone https://github.com/digitalinnovationone/dio-agent
    ```
 2. **Acesse a pasta raiz do projeto** *(passo essencial para que o harness carregue o `AGENTS.md` e as skills)*:
    ```bash
-   cd [NOME-DO-REPOSITORIO]
+- Prepare o ambiente. Após instalar o Hermes pela documentação indicada no README e ter baixado o DIO Agent com git clone ou pelo Download ZIP; e abra o vs code acessando a pasta raiz no seu computador
+
    ```
 3. **Inicie o agente no terminal:**
    ```bash
@@ -108,8 +109,11 @@ Este projeto tem caráter **estritamente educacional e defensivo**. As instruç�
 
 ## 👨‍💻 Autor
 
-Desenvolvido por **[Marcelo Dos Santos Nardi]** durante o desafio de projetos da **[DIO (Digital Innovation One)](https://dio.me)**.
+Desenvolvido por **Marcelo Dos Santos Nardi** durante o desafio de projetos da **[DIO (Digital Innovation One)](https://dio.me)**.
 
 [![www.linkedin.com/in/marcelo-nardi-b2719842b]/)
+
+
 [![https://github.com/marcelo-red/dio-agent-cybersecurity.git])
+
 **
