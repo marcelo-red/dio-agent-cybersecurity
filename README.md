@@ -50,7 +50,9 @@ Além do fluxo básico do desafio, estruturei a skill para que **toda análise c
 ### Passo a passo
 1. **Clone este repositório:**
    ```bash
-   git clone https://github.com/digitalinnovationone/dio-agent
+   git clone https://github.com/marcelo-red/dio-agent-cybersecurity.git
+cd dio-agent-cybersecurity
+
    ```
 2. **Acesse a pasta raiz do projeto** *(passo essencial para que o harness carregue o `AGENTS.md` e as skills)*:
    ```bash
