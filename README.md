@@ -54,9 +54,8 @@ Além do fluxo básico do desafio, estruturei a skill para que **toda análise c
    ```
 2. **Acesse a pasta raiz do projeto** *(passo essencial para que o harness carregue o `AGENTS.md` e as skills)*:
    ```bash
-- Prepare o ambiente. Após instalar o Hermes pela documentação indicada no README e ter baixado o DIO Agent com git clone ou pelo Download ZIP; e abra o vs code acessando a pasta raiz no seu computador
-
-   ```
+   Prepare o ambiente. Após instalar o Hermes pela documentação indicada no README e ter baixado o DIO Agent com git clone ou pelo Download ZIP; e abra o vs code acessando a pasta raiz no seu computador
+    ```
 3. **Inicie o agente no terminal:**
    ```bash
    hermes
@@ -111,9 +110,9 @@ Este projeto tem caráter **estritamente educacional e defensivo**. As instruç�
 
 Desenvolvido por **Marcelo Dos Santos Nardi** durante o desafio de projetos da **[DIO (Digital Innovation One)](https://dio.me)**.
 
-[![www.linkedin.com/in/marcelo-nardi-b2719842b]/)
+www.linkedin.com/in/marcelo-nardi-b2719842b
 
 
-[![https://github.com/marcelo-red/dio-agent-cybersecurity.git])
+https://github.com/marcelo-red/dio-agent-cybersecurity.git
 
 **
