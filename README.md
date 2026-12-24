@@ -1,3 +1,4 @@
+<img width="1920" height="1080" alt="Print da análise de vulnerabilidade" src="https://github.com/user-attachments/assets/fe8c0fdd-d6a9-45f0-bb47-bd5d1bd172c9" />
 **# 🛡️ DIO Agent — Mentor de Cibersegurança & AppSec
 
 ![Status](https://shields.io)
@@ -75,6 +76,8 @@ Além do fluxo básico do desafio, estruturei a skill para que **toda análise c
 Ao apresentar um cenário de **servidor Ubuntu de laboratório exposto na internet**, o agente não entrega comandos imediatos — ele primeiro investiga a superfície de ataque e os controles existentes:
 
 ![Print das perguntas de contexto do agente](./docs/prints/01-perguntas-contexto.png)
+<img width="1920" height="1080" alt="Print da análise de vulnerabilidade" src="https://github.com/user-attachments/assets/48bdeb57-fb5f-4136-b34f-763e7b217ea8" />
+
 
 ### 2. Análise de SQL Injection (`app.py`) + MITRE ATT&CK
 Análise de um endpoint de login vulnerável (concatenação direta de strings SQL), mapeando a técnica **MITRE ATT&CK T1190**, a **CWE-89** e a severidade do risco:
