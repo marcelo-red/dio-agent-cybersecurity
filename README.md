@@ -1,8 +1,5 @@
 **# 🛡️ DIO Agent — Mentor de Cibersegurança & AppSec
 
-![Status](https://shields.io)
-![Focus](https://shields.io)
-![Harness](https://shields.io)
 
 Evolução do **[DIO Agent](https://github.com)** transformado em um **Mentor Especialista em Cibersegurança**. Em vez de apenas apontar falhas ou entregar códigos prontos, o agente atua como um analista de segurança sênior: investiga o contexto do ambiente, classifica riscos com base em frameworks de mercado e guia o desenvolvedor na mitigação defensiva.
 
@@ -111,8 +108,8 @@ Este projeto tem caráter **estritamente educacional e defensivo**. As instruç�
 
 ## 👨‍💻 Autor
 
-Desenvolvido por **[Seu Nome]** durante o desafio de projetos da **[DIO (Digital Innovation One)](https://dio.me)**.
+Desenvolvido por **[Marcelo Dos Santos Nardi]** durante o desafio de projetos da **[DIO (Digital Innovation One)](https://dio.me)**.
 
-[![LinkedIn](https://shields.io)](https://linkedin.com[SEU-PERFIL-LINKEDIN]/)
-[![GitHub](https://shields.io)](https://github.com[SEU-USUARIO-GITHUB])
+[![www.linkedin.com/in/marcelo-nardi-b2719842b]/)
+[![https://github.com/marcelo-red/dio-agent-cybersecurity.git])
 **
